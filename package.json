@@ -1,5 +1,8 @@
 {
-  "name": "wanderlust-by-tarun",
+  "engines": {
+    "node": "v22.17.0"
+  },
+  "name": "Ticket2Explore",
   "version": "1.0.0",
   "description": "Full-stack Airbnb-style web app built with Express, MongoDB, and EJS templates.",
   "main": "app.js",
@@ -19,7 +22,7 @@
     "ejs",
     "mongodb"
   ],
-  "author": "Tarun",
+  "author": "Subrat",
   "license": "ISC",
   "dependencies": {
     "@mapbox/mapbox-sdk": "^0.16.2",
