@@ -1,21 +1,16 @@
 {
-  "engines": {
-    "node": "v22.17.0"
-  },
-  "name": "Ticket2Explore",
+  "name": "ticket2explore",
   "version": "1.0.0",
   "description": "Full-stack Airbnb-style web app built with Express, MongoDB, and EJS templates.",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js",
-    "vercel-build": "echo 'Vercel build step - no additional build required'"
+    "dev": "nodemon app.js"
   },
   "engines": {
-    "node": "22.x"
+    "node": ">=18"
   },
   "keywords": [
-    "wanderlust",
     "travel",
     "airbnb-clone",
     "express",
